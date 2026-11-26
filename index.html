@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- November 3, 2026 - Jimmy Wong - Lab 11 -->
+<!-- November 24, 2026 - Jimmy Wong - Lab 13 -->
 <html lang="en">
     <head>
         <meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0">
@@ -148,7 +148,33 @@
             <button id="location-btn">Share My Location!</button>
             <p id="location-display"></p>
         </main>
+
+        <!-- Vue Created -->
+        <h2>Vue Demo (separate from the counter above)</h2>
+        <div id="vue-demo">
+            <p>{{ likes }} likes</p>
+            <button @click="incrementLikes">Like this page!</button>
+            <p v-if="likes > 0">You like this page!</p>
+            <p v-if="likes > 5">Thanks for your support!</p>
+            <p v-if="likes > 10">We appreciate your loyalty!</p>
+        </div>
+        
         <script src="dist/script.js"></script>
+        
+        <!-- Vue CDN -->
+        <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+        <script>
+            const { createApp } = Vue;
+            createApp({
+                data() {
+                    return { likes: 0 };
+                },
+                methods: {
+                    incrementLikes() { this.likes++; }
+                }
+            }).mount('#vue-demo');
+        </script>
+        
         <footer><p>&copy; 2026 Jimmy Wong. All rights reserved.</p></footer>
     </body>
 </html>
