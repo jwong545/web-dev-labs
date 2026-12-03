@@ -81,7 +81,8 @@ if (likeBtn && likeCount) {
 } else {
     console.warn('Like button or count element missing from the page.');
 }
-LikeCounter.likes = 5; // This line is valid because 'likes' is a number.
+
+// LikeCounter.likes = 5; // This line is valid because 'likes' is a number.
 console.log(formatLikes(5)); // Outputs: "5 likes"
 console.log(formatLikes("10")); // Outputs: "10 likes"
 
