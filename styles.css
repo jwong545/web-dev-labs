@@ -1,4 +1,4 @@
-/* September 25, 2026 - Jimmy Wong - Lab 06 */
+/* December 2, 2026 - Jimmy Wong - Lab 14 */
 body {
     font-family: Arial, sans-serif;
     color: #222;
@@ -6,7 +6,7 @@ body {
     margin: 40px auto;
 }
 
-p { color: red; }
+p { color: #2F0C00; }
 
 * { box-sizing: border-box; }
 

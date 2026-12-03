@@ -1,4 +1,4 @@
-// Jimmy Wong - November 24, 2026 - Lab 13
+// Jimmy Wong - December 2, 2026 - Lab 14
 // script.js converted to TypeScript, script.ts
 
 // Zip code validation
@@ -11,7 +11,7 @@ zipInput.addEventListener('input', () => {
 
 // Displaying name and labs completed
 const studentName = "Jimmy Wong";
-let labsCompleted: number = 12;
+let labsCompleted: number = 13;
 let isEnrolled: boolean = false;
 labsCompleted = labsCompleted + 1; // Increment labsCompleted by 1
 console.log(`Hello, my name is ${studentName}. I have completed ${labsCompleted} labs.`);
