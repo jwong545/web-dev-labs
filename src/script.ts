@@ -82,6 +82,7 @@ if (likeBtn && likeCount) {
     console.warn('Like button or count element missing from the page.');
 }
 
+LikeCounter.likes = "five"; // This line will cause a TypeScript error because 'likes' is expected to be a number, not a string.
 console.log(formatLikes(5)); // Outputs: "5 likes"
 console.log(formatLikes("10")); // Outputs: "10 likes"
 
